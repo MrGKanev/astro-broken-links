@@ -1,6 +1,6 @@
 {
   "name": "astro-broken-links",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Streaming link validation for Astro builds, with anchors, assets and CI reports.",
   "type": "module",
   "license": "MIT",
@@ -68,5 +68,8 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
